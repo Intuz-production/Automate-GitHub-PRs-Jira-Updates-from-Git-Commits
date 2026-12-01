@@ -4,7 +4,7 @@
     "instanceId": "1a54c41d9050a8f1fa6f74ca858828ad9fb97b9fafa3e9760e576171c531a787",
     "templateCredsSetupCompleted": true
   },
-  "name": "My workflow 19",
+  "name": "Automate GitHub Pull Requests and JIRA Updates from Git Commits",
   "tags": [],
   "nodes": [
     {
